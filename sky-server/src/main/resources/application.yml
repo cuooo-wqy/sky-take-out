@@ -12,6 +12,22 @@ spring:
       url: jdbc:mysql://${sky.datasource.host}:${sky.datasource.port}/${sky.datasource.database}?serverTimezone=Asia/Shanghai&useUnicode=true&characterEncoding=utf-8&zeroDateTimeBehavior=convertToNull&useSSL=false&allowPublicKeyRetrieval=true
       username: ${sky.datasource.username}
       password: ${sky.datasource.password}
+      # 连接池大小配置
+      initial-size: 5
+      min-idle: 5
+      max-active: 20
+      # 获取连接的最大等待时间（毫秒）
+      max-wait: 60000
+      # 连接保活：保持空闲连接活跃，防止被 MySQL 断开
+      keep-alive: true
+      keep-alive-between-time-millis: 60000
+      # 空闲连接检测
+      time-between-eviction-runs-millis: 60000
+      min-evictable-idle-time-millis: 300000
+      validation-query: SELECT 1
+      test-while-idle: true
+      test-on-borrow: false
+      test-on-return: false
 
 mybatis:
   #mapper配置文件
@@ -37,3 +53,10 @@ sky:
     admin-ttl: 7200000
     # 设置前端传递过来的令牌名称
     admin-token-name: token
+
+  #阿里云oss
+  alioss:
+    endpoint: ${sky.alioss.endpoint}
+    access-key-id: ${sky.alioss.access-key-id}
+    access-key-secret: ${sky.alioss.access-key-secret}
+    bucket-name: ${sky.alioss.bucket-name}

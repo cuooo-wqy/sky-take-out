@@ -7,3 +7,9 @@ sky:
     username: root
     password: newpassword
 
+  alioss:
+    endpoint: oss-cn-beijing.aliyuncs.com
+    access-key-id: LTAI5t8yxKsTH8MRJuPLiQSZ
+    access-key-secret: MiNgZH04Y61FJKb3tBuFABfhZvkaPp
+    bucket-name: sky-wqy
+
