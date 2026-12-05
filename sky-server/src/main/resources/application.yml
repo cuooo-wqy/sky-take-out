@@ -29,6 +29,15 @@ spring:
       test-on-borrow: false
       test-on-return: false
 
+
+  redis:
+    host: ${sky.redis.host}
+    port: ${sky.redis.port}
+    #password: ${sky.redis.password}
+    database: ${sky.redis.database}
+
+
+
 mybatis:
   #mapper配置文件
   mapper-locations: classpath:mapper/*.xml

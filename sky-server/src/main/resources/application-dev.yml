@@ -13,3 +13,9 @@ sky:
     access-key-secret: MiNgZH04Y61FJKb3tBuFABfhZvkaPp
     bucket-name: sky-wqy
 
+  redis:
+    host: localhost
+    port: 6379
+    #password: 12345
+    database: 10
+
