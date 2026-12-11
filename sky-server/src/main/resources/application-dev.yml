@@ -19,3 +19,10 @@ sky:
     #password: 12345
     database: 10
 
+  wechat:
+    appid: wx3ae5a018b6fb7c63
+    secret: fca3ae3eb7d423acf60e77764cd55072
+
+
+
+

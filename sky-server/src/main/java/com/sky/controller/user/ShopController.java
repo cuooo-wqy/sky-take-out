@@ -1,4 +1,4 @@
-package com.sky.controller.admin.user;
+package com.sky.controller.user;
 
 import com.sky.result.Result;
 import io.swagger.annotations.Api;
@@ -9,7 +9,7 @@ import org.springframework.data.redis.core.RedisTemplate;
 import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.*;
 
-@RestController("userController")
+@RestController
 @RequestMapping("/user/shop")
 @Api(tags="店铺管理相关接口")
 @Slf4j
