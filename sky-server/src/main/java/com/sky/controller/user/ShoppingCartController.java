@@ -32,6 +32,13 @@ public class ShoppingCartController {
         List<ShoppingCart> list = shoppingCartService.showShoppingCart();
         return Result.success(list);
     }
+    @DeleteMapping("/clean")
+    @ApiOperation("清空购物车")
+    public Result clean(){
+        //获取到当前微信用户的id
+        shoppingCartService.cleanShoppingCart();
+        return Result.success();
+    }
 
 
 }
